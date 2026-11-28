@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wamdastudios.mhtarabah",
+      "sha256_cert_fingerprints": [
+        "8F:FD:CD:FD:3B:9A:9C:E6:4C:9B:4F:DD:79:9F:45:E0:DC:DE:7D:C8:41:93:71:52:B6:6F:9E:16:38:1E:84:17"
+      ]
+    }
+  }
+]
